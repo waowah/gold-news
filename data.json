@@ -1,25 +1,25 @@
 {
   "meta": {
-    "updated_iso": "2026-12-03T07:37:19.220768+07:00",
+    "updated_iso": "2026-12-03T17:33:19.503707+07:00",
     "updated_date": "2026-12-03",
-    "updated_th": "3 ธ.ค. 2569 เวลา 07:37 น.",
+    "updated_th": "3 ธ.ค. 2569 เวลา 17:33 น.",
     "gta_round": "",
-    "gta_time_th": "02/12/2569 เวลา 16:51 น. (ครั้งที่ 30)",
+    "gta_time_th": "03/12/2569 เวลา 17:24 น. (ครั้งที่ 57)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
     "analysis_updated_th": "17 ก.ค. 2569 เวลา 11:53 น."
   },
   "thai_gold": {
-    "bar_sell": 58500.0,
-    "bar_buy": 58300.0,
-    "jewelry_sell": 59300.0,
-    "jewelry_buy": 57138.04,
+    "bar_sell": 59550.0,
+    "bar_buy": 59350.0,
+    "jewelry_sell": 60350.0,
+    "jewelry_buy": 58168.92,
     "bar_sell_prev": 58000.0,
     "bar_buy_prev": 57800.0
   },
   "spot": {
-    "xau_usd": 3649.84,
+    "xau_usd": 3717.72,
     "xau_usd_prev": 3596.6,
     "usd_thb": 34.0381,
     "usd_thb_prev": 33.8966,
@@ -56,7 +56,7 @@
     {
       "label": "ธ.ค.",
       "year": 2569,
-      "price": 58500.0,
+      "price": 59550.0,
       "current": true
     }
   ],
@@ -297,9 +297,9 @@
     },
     {
       "date": "2026-12-03",
-      "xau": 3649.84,
+      "xau": 3717.72,
       "thb": 34.0381,
-      "bar_sell": 58500.0
+      "bar_sell": 59550.0
     }
   ],
   "analysis": {
@@ -465,12 +465,12 @@
     ]
   },
   "volatility": {
-    "sd_pct": 6.5,
+    "sd_pct": 6.4,
     "mean": 64280,
     "lo": 56679,
     "hi": 71881,
     "level": "ค่อนข้างสูง (Elevated)",
-    "vs_norm": 3.5,
+    "vs_norm": 3.4,
     "closed": [
       64150.0,
       69850.0,
@@ -480,9 +480,9 @@
     ]
   },
   "odds": {
-    "up": 52,
-    "side": 24,
-    "down": 24,
+    "up": 57,
+    "side": 22,
+    "down": 21,
     "summary": "สัญญาณ 7 วันเอียงขึ้น — ปัจจัยหลักคือทิศทางค่าเงินบาทและโมเมนตัมทองโลก",
     "signals": [
       [
@@ -496,13 +496,17 @@
       [
         "ยืนเหนือค่าเฉลี่ย 5 วัน",
         "green"
+      ],
+      [
+        "โมเมนตัมรายสัปดาห์บวก",
+        "green"
       ]
     ]
   },
   "tech": {
     "r2": 4175,
-    "r1": 3675,
-    "s1": 3625,
+    "r1": 3750,
+    "s1": 3700,
     "s2": 3500,
     "range_lo": 3524,
     "range_hi": 4117
