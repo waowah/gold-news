@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_iso": "2026-12-06T00:25:44.661257+07:00",
+    "updated_iso": "2026-12-06T15:45:20.564098+07:00",
     "updated_date": "2026-12-06",
-    "updated_th": "6 ธ.ค. 2569 เวลา 00:25 น.",
+    "updated_th": "6 ธ.ค. 2569 เวลา 15:45 น.",
     "gta_round": "",
-    "gta_time_th": "05/12/2569 เวลา 09:10 น. (ครั้งที่ 1)",
+    "gta_time_th": "06/12/2569 เวลา 09:13 น. (ครั้งที่ 1)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
@@ -21,7 +21,7 @@
   "spot": {
     "xau_usd": 3795.15,
     "xau_usd_prev": 3795.15,
-    "usd_thb": 33.9889,
+    "usd_thb": 33.9911,
     "usd_thb_prev": 33.9889,
     "london_am": 4070.95,
     "london_pm": 4039.75,
@@ -298,7 +298,7 @@
     {
       "date": "2026-12-06",
       "xau": 3795.15,
-      "thb": 33.9889,
+      "thb": 33.9911,
       "bar_sell": 60950.0
     }
   ],
