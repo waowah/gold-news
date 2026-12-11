@@ -1,25 +1,25 @@
 {
   "meta": {
-    "updated_iso": "2026-12-11T08:52:25.675431+07:00",
+    "updated_iso": "2026-12-11T23:17:40.745581+07:00",
     "updated_date": "2026-12-11",
-    "updated_th": "11 ธ.ค. 2569 เวลา 08:52 น.",
+    "updated_th": "11 ธ.ค. 2569 เวลา 23:17 น.",
     "gta_round": "",
-    "gta_time_th": "10/12/2569 เวลา 17:10 น. (ครั้งที่ 36)",
+    "gta_time_th": "11/12/2569 เวลา 17:24 น. (ครั้งที่ 45)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
     "analysis_updated_th": "17 ก.ค. 2569 เวลา 11:53 น."
   },
   "thai_gold": {
-    "bar_sell": 60550.0,
-    "bar_buy": 60350.0,
-    "jewelry_sell": 61350.0,
-    "jewelry_buy": 59139.16,
+    "bar_sell": 59750.0,
+    "bar_buy": 59550.0,
+    "jewelry_sell": 60550.0,
+    "jewelry_buy": 58366.0,
     "bar_sell_prev": 60550.0,
     "bar_buy_prev": 60350.0
   },
   "spot": {
-    "xau_usd": 3658.22,
+    "xau_usd": 3702.57,
     "xau_usd_prev": 3737.37,
     "usd_thb": 33.9472,
     "usd_thb_prev": 33.8741,
@@ -56,7 +56,7 @@
     {
       "label": "ธ.ค.",
       "year": 2569,
-      "price": 60550.0,
+      "price": 59750.0,
       "current": true
     }
   ],
@@ -297,9 +297,9 @@
     },
     {
       "date": "2026-12-11",
-      "xau": 3658.22,
+      "xau": 3702.57,
       "thb": 33.9472,
-      "bar_sell": 60550.0
+      "bar_sell": 59750.0
     }
   ],
   "analysis": {
@@ -465,12 +465,12 @@
     ]
   },
   "volatility": {
-    "sd_pct": 6.3,
+    "sd_pct": 6.4,
     "mean": 64280,
     "lo": 56679,
     "hi": 71881,
     "level": "ค่อนข้างสูง (Elevated)",
-    "vs_norm": 3.3,
+    "vs_norm": 3.4,
     "closed": [
       64150.0,
       69850.0,
@@ -505,8 +505,8 @@
   },
   "tech": {
     "r2": 4175,
-    "r1": 3675,
-    "s1": 3625,
+    "r1": 3725,
+    "s1": 3675,
     "s2": 3500,
     "range_lo": 3524,
     "range_hi": 4117
