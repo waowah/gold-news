@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_iso": "2026-12-14T22:30:41.383415+07:00",
-    "updated_date": "2026-12-14",
-    "updated_th": "14 ธ.ค. 2569 เวลา 22:30 น.",
+    "updated_iso": "2026-12-15T00:36:30.206425+07:00",
+    "updated_date": "2026-12-15",
+    "updated_th": "15 ธ.ค. 2569 เวลา 00:36 น.",
     "gta_round": "",
     "gta_time_th": "14/12/2569 เวลา 17:28 น. (ครั้งที่ 18)",
     "source_thai": "chnwt-api",
@@ -15,14 +15,14 @@
     "bar_buy": 59350.0,
     "jewelry_sell": 60350.0,
     "jewelry_buy": 58168.92,
-    "bar_sell_prev": 60000.0,
-    "bar_buy_prev": 59800.0
+    "bar_sell_prev": 59550.0,
+    "bar_buy_prev": 59350.0
   },
   "spot": {
-    "xau_usd": 3674.68,
-    "xau_usd_prev": 3731.42,
+    "xau_usd": 3662.26,
+    "xau_usd_prev": 3674.68,
     "usd_thb": 33.956,
-    "usd_thb_prev": 33.9647,
+    "usd_thb_prev": 33.956,
     "london_am": 4070.95,
     "london_pm": 4039.75,
     "newyork": 4016.44
@@ -61,12 +61,6 @@
     }
   ],
   "spot_history": [
-    {
-      "date": "2026-11-05",
-      "xau": 4117.1,
-      "thb": 33.6384,
-      "bar_sell": 65250.0
-    },
     {
       "date": "2026-11-06",
       "xau": 4064.7,
@@ -300,6 +294,12 @@
       "xau": 3674.68,
       "thb": 33.956,
       "bar_sell": 59550.0
+    },
+    {
+      "date": "2026-12-15",
+      "xau": 3662.26,
+      "thb": 33.956,
+      "bar_sell": 59550.0
     }
   ],
   "analysis": {
@@ -500,11 +500,11 @@
     ]
   },
   "tech": {
-    "r2": 4175,
-    "r1": 3700,
-    "s1": 3650,
+    "r2": 4150,
+    "r1": 3675,
+    "s1": 3625,
     "s2": 3500,
     "range_lo": 3524,
-    "range_hi": 4117
+    "range_hi": 4098
   }
 }
