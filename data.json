@@ -1,27 +1,27 @@
 {
   "meta": {
-    "updated_iso": "2026-12-16T04:46:49.099599+07:00",
+    "updated_iso": "2026-12-16T10:52:45.905925+07:00",
     "updated_date": "2026-12-16",
-    "updated_th": "16 ธ.ค. 2569 เวลา 04:46 น.",
+    "updated_th": "16 ธ.ค. 2569 เวลา 10:52 น.",
     "gta_round": "",
-    "gta_time_th": "15/12/2569 เวลา 16:49 น. (ครั้งที่ 15)",
+    "gta_time_th": "16/12/2569 เวลา 10:29 น. (ครั้งที่ 7)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
     "analysis_updated_th": "17 ก.ค. 2569 เวลา 11:53 น."
   },
   "thai_gold": {
-    "bar_sell": 59600.0,
-    "bar_buy": 59400.0,
-    "jewelry_sell": 60400.0,
-    "jewelry_buy": 58214.4,
+    "bar_sell": 59350.0,
+    "bar_buy": 59150.0,
+    "jewelry_sell": 60150.0,
+    "jewelry_buy": 57971.84,
     "bar_sell_prev": 59600.0,
     "bar_buy_prev": 59400.0
   },
   "spot": {
-    "xau_usd": 3706.82,
+    "xau_usd": 3690.22,
     "xau_usd_prev": 3704.92,
-    "usd_thb": 34.0624,
+    "usd_thb": 33.9641,
     "usd_thb_prev": 34.0624,
     "london_am": 4070.95,
     "london_pm": 4039.75,
@@ -56,7 +56,7 @@
     {
       "label": "ธ.ค.",
       "year": 2569,
-      "price": 59600.0,
+      "price": 59350.0,
       "current": true
     }
   ],
@@ -297,9 +297,9 @@
     },
     {
       "date": "2026-12-16",
-      "xau": 3706.82,
-      "thb": 34.0624,
-      "bar_sell": 59600.0
+      "xau": 3690.22,
+      "thb": 33.9641,
+      "bar_sell": 59350.0
     }
   ],
   "analysis": {
@@ -480,14 +480,18 @@
     ]
   },
   "odds": {
-    "up": 34,
-    "side": 26,
-    "down": 40,
+    "up": 21,
+    "side": 22,
+    "down": 57,
     "summary": "สัญญาณ 7 วันเอียงลง — แรงกดดันจากค่าเงินบาท/ทองโลกอ่อนตัว",
     "signals": [
       [
-        "ทองโลกขึ้นรายวัน",
-        "green"
+        "บาทแข็งค่า กดทองบาท",
+        "red"
+      ],
+      [
+        "ทองโลกลงรายวัน",
+        "red"
       ],
       [
         "หลุดค่าเฉลี่ย 5 วัน",
