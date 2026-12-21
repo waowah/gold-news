@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_iso": "2026-12-21T16:03:59.293779+07:00",
-    "updated_date": "2026-12-21",
-    "updated_th": "21 ธ.ค. 2569 เวลา 16:03 น.",
+    "updated_iso": "2026-12-22T01:07:56.093447+07:00",
+    "updated_date": "2026-12-22",
+    "updated_th": "22 ธ.ค. 2569 เวลา 01:07 น.",
     "gta_round": "",
-    "gta_time_th": "21/12/2569 เวลา 15:21 น. (ครั้งที่ 13)",
+    "gta_time_th": "21/12/2569 เวลา 16:53 น. (ครั้งที่ 15)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
@@ -15,14 +15,14 @@
     "bar_buy": 58950.0,
     "jewelry_sell": 59950.0,
     "jewelry_buy": 57774.76,
-    "bar_sell_prev": 59400.0,
-    "bar_buy_prev": 59200.0
+    "bar_sell_prev": 59150.0,
+    "bar_buy_prev": 58950.0
   },
   "spot": {
-    "xau_usd": 3648.4,
-    "xau_usd_prev": 3657.75,
+    "xau_usd": 3618.36,
+    "xau_usd_prev": 3648.4,
     "usd_thb": 34.2393,
-    "usd_thb_prev": 34.2148,
+    "usd_thb_prev": 34.2393,
     "london_am": 4070.95,
     "london_pm": 4039.75,
     "newyork": 4016.44
@@ -61,12 +61,6 @@
     }
   ],
   "spot_history": [
-    {
-      "date": "2026-11-12",
-      "xau": 3944.1,
-      "thb": 33.7226,
-      "bar_sell": 63150.0
-    },
     {
       "date": "2026-11-13",
       "xau": 3886.95,
@@ -300,6 +294,12 @@
       "xau": 3648.4,
       "thb": 34.2393,
       "bar_sell": 59150.0
+    },
+    {
+      "date": "2026-12-22",
+      "xau": 3618.36,
+      "thb": 34.2393,
+      "bar_sell": 59150.0
     }
   ],
   "analysis": {
@@ -480,9 +480,9 @@
     ]
   },
   "odds": {
-    "up": 28,
-    "side": 28,
-    "down": 44,
+    "up": 25,
+    "side": 26,
+    "down": 49,
     "summary": "สัญญาณ 7 วันเอียงลง — แรงกดดันจากค่าเงินบาท/ทองโลกอ่อนตัว",
     "signals": [
       [
@@ -492,15 +492,19 @@
       [
         "หลุดค่าเฉลี่ย 5 วัน",
         "red"
+      ],
+      [
+        "โมเมนตัมรายสัปดาห์ลบ",
+        "red"
       ]
     ]
   },
   "tech": {
-    "r2": 4000,
-    "r1": 3675,
-    "s1": 3625,
+    "r2": 3950,
+    "r1": 3650,
+    "s1": 3600,
     "s2": 3500,
     "range_lo": 3524,
-    "range_hi": 3944
+    "range_hi": 3887
   }
 }
