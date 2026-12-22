@@ -1,27 +1,27 @@
 {
   "meta": {
-    "updated_iso": "2026-12-22T01:07:56.093447+07:00",
+    "updated_iso": "2026-12-22T14:28:59.706863+07:00",
     "updated_date": "2026-12-22",
-    "updated_th": "22 ธ.ค. 2569 เวลา 01:07 น.",
+    "updated_th": "22 ธ.ค. 2569 เวลา 14:28 น.",
     "gta_round": "",
-    "gta_time_th": "21/12/2569 เวลา 16:53 น. (ครั้งที่ 15)",
+    "gta_time_th": "22/12/2569 เวลา 14:20 น. (ครั้งที่ 17)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
     "analysis_updated_th": "17 ก.ค. 2569 เวลา 11:53 น."
   },
   "thai_gold": {
-    "bar_sell": 59150.0,
-    "bar_buy": 58950.0,
-    "jewelry_sell": 59950.0,
-    "jewelry_buy": 57774.76,
+    "bar_sell": 58250.0,
+    "bar_buy": 58050.0,
+    "jewelry_sell": 59050.0,
+    "jewelry_buy": 56895.48,
     "bar_sell_prev": 59150.0,
     "bar_buy_prev": 58950.0
   },
   "spot": {
-    "xau_usd": 3618.36,
+    "xau_usd": 3597.91,
     "xau_usd_prev": 3648.4,
-    "usd_thb": 34.2393,
+    "usd_thb": 34.1709,
     "usd_thb_prev": 34.2393,
     "london_am": 4070.95,
     "london_pm": 4039.75,
@@ -56,7 +56,7 @@
     {
       "label": "ธ.ค.",
       "year": 2569,
-      "price": 59150.0,
+      "price": 58250.0,
       "current": true
     }
   ],
@@ -297,9 +297,9 @@
     },
     {
       "date": "2026-12-22",
-      "xau": 3618.36,
-      "thb": 34.2393,
-      "bar_sell": 59150.0
+      "xau": 3597.91,
+      "thb": 34.1709,
+      "bar_sell": 58250.0
     }
   ],
   "analysis": {
@@ -465,12 +465,12 @@
     ]
   },
   "volatility": {
-    "sd_pct": 6.4,
+    "sd_pct": 6.5,
     "mean": 64280,
     "lo": 56679,
     "hi": 71881,
     "level": "ค่อนข้างสูง (Elevated)",
-    "vs_norm": 3.4,
+    "vs_norm": 3.5,
     "closed": [
       64150.0,
       69850.0,
@@ -480,11 +480,15 @@
     ]
   },
   "odds": {
-    "up": 25,
-    "side": 26,
-    "down": 49,
+    "up": 21,
+    "side": 22,
+    "down": 57,
     "summary": "สัญญาณ 7 วันเอียงลง — แรงกดดันจากค่าเงินบาท/ทองโลกอ่อนตัว",
     "signals": [
+      [
+        "บาทแข็งค่า กดทองบาท",
+        "red"
+      ],
       [
         "ทองโลกลงรายวัน",
         "red"
@@ -501,8 +505,8 @@
   },
   "tech": {
     "r2": 3950,
-    "r1": 3650,
-    "s1": 3600,
+    "r1": 3625,
+    "s1": 3575,
     "s2": 3500,
     "range_lo": 3524,
     "range_hi": 3887
