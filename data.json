@@ -1,38 +1,33 @@
 {
   "meta": {
-    "updated_iso": "2026-12-31T23:39:50.593289+07:00",
-    "updated_date": "2026-12-31",
-    "updated_th": "31 ธ.ค. 2569 เวลา 23:39 น.",
+    "updated_iso": "2027-01-01T15:04:17.401745+07:00",
+    "updated_date": "2027-01-01",
+    "updated_th": "1 ม.ค. 2570 เวลา 15:04 น.",
     "gta_round": "",
-    "gta_time_th": "31/12/2569 เวลา 17:18 น. (ครั้งที่ 35)",
+    "gta_time_th": "01/01/2570 เวลา 09:01 น. (ครั้งที่ 1)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
     "analysis_updated_th": "17 ก.ค. 2569 เวลา 11:53 น."
   },
   "thai_gold": {
-    "bar_sell": 57500.0,
-    "bar_buy": 57300.0,
-    "jewelry_sell": 58300.0,
-    "jewelry_buy": 56152.64,
-    "bar_sell_prev": 57300.0,
-    "bar_buy_prev": 57100.0
+    "bar_sell": 57800.0,
+    "bar_buy": 57600.0,
+    "jewelry_sell": 58600.0,
+    "jewelry_buy": 56440.68,
+    "bar_sell_prev": 57500.0,
+    "bar_buy_prev": 57300.0
   },
   "spot": {
-    "xau_usd": 3575.16,
-    "xau_usd_prev": 3550.3,
-    "usd_thb": 33.9945,
-    "usd_thb_prev": 33.9854,
+    "xau_usd": 3577.63,
+    "xau_usd_prev": 3575.16,
+    "usd_thb": 34.0705,
+    "usd_thb_prev": 33.9945,
     "london_am": 4070.95,
     "london_pm": 4039.75,
     "newyork": 4016.44
   },
   "monthly_bar_sell": [
-    {
-      "label": "ก.ค.",
-      "year": 2569,
-      "price": 64150.0
-    },
     {
       "label": "ส.ค.",
       "year": 2569,
@@ -56,17 +51,16 @@
     {
       "label": "ธ.ค.",
       "year": 2569,
-      "price": 57500.0,
+      "price": 57500.0
+    },
+    {
+      "label": "ม.ค.",
+      "year": 2570,
+      "price": 57800.0,
       "current": true
     }
   ],
   "spot_history": [
-    {
-      "date": "2026-11-22",
-      "xau": 3539.0,
-      "thb": 33.9184,
-      "bar_sell": 57150.0
-    },
     {
       "date": "2026-11-23",
       "xau": 3622.0,
@@ -300,6 +294,12 @@
       "xau": 3575.16,
       "thb": 33.9945,
       "bar_sell": 57500.0
+    },
+    {
+      "date": "2027-01-01",
+      "xau": 3577.63,
+      "thb": 34.0705,
+      "bar_sell": 57800.0
     }
   ],
   "analysis": {
@@ -465,33 +465,37 @@
     ]
   },
   "volatility": {
-    "sd_pct": 6.6,
-    "mean": 64280,
-    "lo": 56679,
-    "hi": 71881,
-    "level": "ค่อนข้างสูง (Elevated)",
-    "vs_norm": 3.6,
+    "sd_pct": 8.1,
+    "mean": 62950,
+    "lo": 53598,
+    "hi": 72302,
+    "level": "สูง (High)",
+    "vs_norm": 5.1,
     "closed": [
-      64150.0,
       69850.0,
       66550.0,
       62200.0,
-      58650.0
+      58650.0,
+      57500.0
     ]
   },
   "odds": {
-    "up": 34,
-    "side": 26,
-    "down": 40,
-    "summary": "สัญญาณ 7 วันเอียงลง — แรงกดดันจากค่าเงินบาท/ทองโลกอ่อนตัว",
+    "up": 50,
+    "side": 22,
+    "down": 28,
+    "summary": "สัญญาณ 7 วันเอียงขึ้น — ปัจจัยหลักคือทิศทางค่าเงินบาทและโมเมนตัมทองโลก",
     "signals": [
+      [
+        "บาทอ่อนค่า หนุนทองบาท",
+        "green"
+      ],
       [
         "ทองโลกขึ้นรายวัน",
         "green"
       ],
       [
-        "หลุดค่าเฉลี่ย 5 วัน",
-        "red"
+        "ยืนเหนือค่าเฉลี่ย 5 วัน",
+        "green"
       ],
       [
         "โมเมนตัมรายสัปดาห์ลบ",
