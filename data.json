@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_iso": "2027-01-01T23:52:34.676007+07:00",
-    "updated_date": "2027-01-01",
-    "updated_th": "1 ม.ค. 2570 เวลา 23:52 น.",
+    "updated_iso": "2027-01-02T14:39:51.032476+07:00",
+    "updated_date": "2027-01-02",
+    "updated_th": "2 ม.ค. 2570 เวลา 14:39 น.",
     "gta_round": "",
-    "gta_time_th": "01/01/2570 เวลา 09:01 น. (ครั้งที่ 1)",
+    "gta_time_th": "02/01/2570 เวลา 09:02 น. (ครั้งที่ 1)",
     "source_thai": "chnwt-api",
     "source_spot": "gold-api.com",
     "notes": "14 Jul (Tue): GTA classic posted fresh round-4 price at 09:59 Bangkok (63,700/63,500), first live update since Saturday 11/07 -- ends the multi-day stale streak. Bar sell down THB1,300 (-2.0%) vs the carried-over Saturday price. Spot XAU/USD (gold-api.com) at $4,059.90 (-1.3% vs prior read) and USD/THB (er-api.com) roughly flat at 33.34.",
@@ -15,14 +15,14 @@
     "bar_buy": 57600.0,
     "jewelry_sell": 58600.0,
     "jewelry_buy": 56440.68,
-    "bar_sell_prev": 57500.0,
-    "bar_buy_prev": 57300.0
+    "bar_sell_prev": 57800.0,
+    "bar_buy_prev": 57600.0
   },
   "spot": {
     "xau_usd": 3577.63,
-    "xau_usd_prev": 3575.16,
-    "usd_thb": 34.0705,
-    "usd_thb_prev": 33.9945,
+    "xau_usd_prev": 3577.63,
+    "usd_thb": 34.0724,
+    "usd_thb_prev": 34.0705,
     "london_am": 4070.95,
     "london_pm": 4039.75,
     "newyork": 4016.44
@@ -61,12 +61,6 @@
     }
   ],
   "spot_history": [
-    {
-      "date": "2026-11-23",
-      "xau": 3622.0,
-      "thb": 33.9434,
-      "bar_sell": 58350.0
-    },
     {
       "date": "2026-11-24",
       "xau": 3625.65,
@@ -300,6 +294,12 @@
       "xau": 3577.63,
       "thb": 34.0705,
       "bar_sell": 57800.0
+    },
+    {
+      "date": "2027-01-02",
+      "xau": 3577.63,
+      "thb": 34.0724,
+      "bar_sell": 57800.0
     }
   ],
   "analysis": {
@@ -480,26 +480,18 @@
     ]
   },
   "odds": {
-    "up": 50,
-    "side": 22,
+    "up": 43,
+    "side": 29,
     "down": 28,
     "summary": "สัญญาณ 7 วันเอียงขึ้น — ปัจจัยหลักคือทิศทางค่าเงินบาทและโมเมนตัมทองโลก",
     "signals": [
-      [
-        "บาทอ่อนค่า หนุนทองบาท",
-        "green"
-      ],
-      [
-        "ทองโลกขึ้นรายวัน",
-        "green"
-      ],
       [
         "ยืนเหนือค่าเฉลี่ย 5 วัน",
         "green"
       ],
       [
-        "โมเมนตัมรายสัปดาห์ลบ",
-        "red"
+        "โมเมนตัมรายสัปดาห์บวก",
+        "green"
       ]
     ]
   },
